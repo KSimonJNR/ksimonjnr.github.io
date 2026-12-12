@@ -19,7 +19,7 @@ const DSA_TIMELINE = [
     title: "Array basics",
     status: "done",
     summary:
-      "Create, access, update, append, remove, and traverse a Python list. Pytest covers each of those operations.",
+      "I create, access, update, append, remove, and traverse a Python list. Pytest covers each of those operations.",
     files: [
       {
         label: "Arrays/basics.py",
@@ -35,7 +35,7 @@ const DSA_TIMELINE = [
     title: "Linear search",
     status: "done",
     summary:
-      "Scan a list from left to right and return the index, or -1. Tests include a hit, a miss, and an empty list.",
+      "I scan a list from left to right and return the index, or -1. My tests include a hit, a miss, and an empty list.",
     files: [
       {
         label: "Arrays/searching.py",
@@ -51,7 +51,7 @@ const DSA_TIMELINE = [
     title: "Binary search",
     status: "done",
     summary:
-      "Iterative search on a sorted array. Returns the index, or -1 when the value is absent. Tests cover ends, a miss, an empty list, and a one-element list.",
+      "I search a sorted array iteratively and return the index, or -1 when the value is absent. My tests cover the ends, a miss, an empty list, and a one-element list.",
     files: [
       {
         label: "Arrays/binary_search.py",
@@ -67,7 +67,7 @@ const DSA_TIMELINE = [
     title: "Pytest on GitHub Actions",
     status: "done",
     summary:
-      "Pushes and pull requests to main check out the repo, install pytest, and run it in the Arrays folder.",
+      "On pushes and pull requests to main, my workflow checks out the repo, installs pytest, and runs it in the Arrays folder.",
     files: [
       {
         label: ".github/workflows/tests.yml",
@@ -79,7 +79,7 @@ const DSA_TIMELINE = [
     title: "Trees on the daily series",
     status: "learning",
     summary:
-      "The public posts are on tree traversal and binary search trees. Those topics are not in the DSA-Journey repository yet.",
+      "I'm studying tree traversal and binary search trees in my daily posts. I have not implemented trees in the DSA-Journey repository.",
     files: [
       {
         label: "Daily posts on X",
@@ -205,7 +205,7 @@ function renderNotYet(topics) {
   }
 
   node.textContent =
-    "Still only named in the DSA-Journey README, not implemented in the repository: " +
+    "Named in my DSA-Journey README and not implemented in the repository yet: " +
     listed +
     ".";
 }
