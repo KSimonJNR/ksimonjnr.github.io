@@ -1,6 +1,6 @@
 # Kennedy
 
-Personal site for Kennedy (GitHub: [KSimonJNR](https://github.com/KSimonJNR), profile name Kennedy-dev). GitHub Pages serves this repository from the root. There is no build step.
+Personal site for Kennedy (Simon Kennedy Thomas). GitHub: [KSimonJNR](https://github.com/KSimonJNR). GitHub Pages serves this repository from the root. There is no build step.
 
 - `index.html` — page
 - `style.css` — layout and theme

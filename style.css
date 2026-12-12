@@ -432,6 +432,15 @@ code {
   max-width: 42rem;
 }
 
+.formal-name,
+.edu-card__name {
+  margin: 0 0 0.75rem;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
 .now-card,
 .skill-card,
 .project-card,
